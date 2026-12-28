@@ -3,31 +3,70 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>stephanie wang</title>
-  <meta name="description" content="" />
+  <meta name="description" content="Stephanie Wang's personal website, projects, and experience." />
+  <title>Stephanie Wang</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
-<body data-page="about">
+<body>
+  <main class="page-shell">
+    <header class="intro">
+      <h1>Stephanie Wang</h1>
+      <p class="intro-copy">I study computer science at Cornell, graduating in 2030.</p>
+      <nav class="social-links" aria-label="Contact and social links">
+        <a href="mailto:you@example.com">Email <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/your-handle/">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/your-handle">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
 
-  <main>
-    <div class="layout">
-      <aside class="sidebar" id="sidebar"></aside>
-
-      <div class="content fade-in">
-        <h1>about</h1>
-        <hr />
-        <ul class="about-list">
-          <p> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean ut convallis dui. Nam lobortis, erat non tempor egestas, arcu ante commodo mauris, aliquet tristique eros ante eu magna. Vestibulum vestibulum elementum odio facilisis mattis. Praesent auctor nisi vitae libero mollis pretium. Vivamus euismod turpis ac tortor cursus, sed viverra risus tempus. Duis ullamcorper metus sed maximus placerat. Praesent vel purus nec leo luctus ullamcorper. Interdum et malesuada fames ac ante ipsum primis in faucibus. Suspendisse eleifend nulla sit amet faucibus pellentesque. Quisque dapibus libero sagittis, condimentum purus eget, suscipit felis. Suspendisse magna sapien, pretium sed ullamcorper in, lobortis sit amet purus. Cras est ligula, commodo porttitor tellus et, pellentesque luctus risus. Sed dictum vel mauris molestie varius. Aliquam scelerisque metus risus, ut blandit leo fermentum a. In sagittis nisl in ornare suscipit. </p>
-          <li><span>-</span><span>what you do, e.g. software engineer at <a href="#" target="_blank" rel="noopener noreferrer">company</a></span></li>
-          <li><span>-</span><span>where you're from / based</span></li>
-          <li><span>-</span><span>your degree, school, and year</span></li>
-          <li><span>-</span><span>a couple personal details, hobbies, or fun facts</span></li>
-          <li><span>-</span><span>feel free to <a href="mailto:you@example.com">get in touch</a></span></li>
-        </ul>
+    <section class="listing-section" aria-labelledby="projects-heading">
+      <div class="section-heading">
+        <h2 id="projects-heading">01 Projects</h2>
       </div>
-    </div>
-  </main>
+      <div class="entries">
+        <article class="entry">
+          <div class="entry-main">
+            <h3>Project name</h3>
+            <p class="entry-date">Month YYYY – Month YYYY</p>
+            <p>A short description of what you built, the problem it solves, and your role in the work.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="entry-main">
+            <h3>Another project</h3>
+            <p class="entry-date">Month YYYY – Present</p>
+            <p>Add a concise blurb here. Mention the tools or ideas that made this project interesting.</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-  <script src="script.js"></script>
+    <section class="listing-section" aria-labelledby="experience-heading">
+      <div class="section-heading">
+        <h2 id="experience-heading">02 Experience</h2>
+      </div>
+      <div class="entries">
+        <article class="entry">
+          <div class="entry-main">
+            <h3>Role title <span class="entry-at">at</span> Organization</h3>
+            <p class="entry-date">Month YYYY – Present</p>
+            <p>Describe your focus, contribution, or impact in one or two clear sentences.</p>
+          </div>
+        </article>
+        <article class="entry">
+          <div class="entry-main">
+            <h3>Previous role <span class="entry-at">at</span> Organization</h3>
+            <p class="entry-date">Month YYYY – Month YYYY</p>
+            <p>Summarize the work and outcomes you want visitors to remember.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <span>Stephanie Wang</span>
+      <a href="mailto:you@example.com">Say hello <span aria-hidden="true">↗</span></a>
+    </footer>
+  </main>
 </body>
 </html>
