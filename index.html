@@ -6,16 +6,35 @@
   <meta name="description" content="Stephanie Wang's personal website, projects, and experience." />
   <title>Stephanie Wang</title>
   <link rel="stylesheet" href="styles.css" />
+  <script src="project-preview.js" defer></script>
+
+  <script type="module">
+    import { createOneko } from "https://oneko.dhrv.pw/oneko.js";
+    createOneko({ 
+      spriteSrc: "./oneko-coat.png",
+      idleThreshold: 2000,
+      freerunChance: 0,
+      bubbleEnabled: false,
+      grabbable: true,
+      zoneAttractionChance: 0
+    });
+  </script>
 </head>
+
 <body>
-  <main class="page-shell">
+  <button class="oneko-toggle" type="button" data-oneko-toggle aria-label="Toggle Oneko" aria-pressed="false" title="Toggle Oneko">
+    <svg class="icon-visible" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="none" stroke="#000000" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5" d="M13.193 6.255C12.934 5.318 13.29 4.12 13.977 3.432C14.887 2.523 16.362 2.523 17.272 3.432C18.182 4.342 18.182 5.818 17.272 6.728C18.182 5.818 19.658 5.818 20.568 6.728C21.477 7.638 21.477 9.113 20.568 10.023C19.88 10.71 18.682 11.066 17.745 10.807C17.248 10.67 16.648 10.647 16.284 11.011L11.011 16.284C10.647 16.648 10.67 17.248 10.807 17.745C11.066 18.682 10.71 19.88 10.023 20.568C9.113 21.477 7.638 21.477 6.728 20.568C5.818 19.658 5.818 18.182 6.728 17.272C5.818 18.182 4.342 18.182 3.432 17.272C2.523 16.362 2.523 14.887 3.432 13.977C4.12 13.29 5.318 12.934 6.255 13.193C6.752 13.33 7.352 13.353 7.716 12.989L12.989 7.716C13.353 7.352 13.33 6.752 13.193 6.255Z"/></svg>
+    <svg class="icon-hidden" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none" stroke="#000000" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.5"><path d="M13.193 6.255C12.934 5.318 13.29 4.12 13.977 3.432C14.887 2.523 16.362 2.523 17.272 3.432C18.182 4.342 18.182 5.818 17.272 6.728C18.182 5.818 19.658 5.818 20.568 6.728C21.477 7.638 21.477 9.113 20.568 10.023C19.88 10.71 18.682 11.066 17.745 10.807C17.248 10.67 16.648 10.647 16.284 11.011L15.1 12.195C15.036 12.259 14.927 12.238 14.891 12.155C14.304 10.786 13.214 9.696 11.845 9.109C11.762 9.073 11.741 8.964 11.805 8.9L12.989 7.716C13.353 7.352 13.33 6.752 13.193 6.255ZM6.728 17.272C5.818 18.182 4.342 18.182 3.432 17.272C2.523 16.362 2.523 14.887 3.432 13.977C4.12 13.29 5.318 12.934 6.255 13.193C6.752 13.33 7.352 13.353 7.716 12.989L8.9 11.805C8.964 11.741 9.073 11.762 9.109 11.845C9.696 13.214 10.786 14.304 12.155 14.891C12.238 14.927 12.259 15.036 12.195 15.1L11.011 16.284C10.647 16.648 10.67 17.248 10.807 17.745C11.066 18.682 10.71 19.88 10.023 20.568C9.113 21.477 7.638 21.477 6.728 20.568C5.818 19.658 5.818 18.182 6.728 17.272Z"/><path d="M17.233 17.232L18.541 18.541"/><path d="M6.767 6.767L5.459 5.459"/><path d="M14.775 18.475V19.4"/><path d="M5.525 9.225L4.6 9.225"/><path d="M18.475 14.775H19.4"/><path d="M9.225 5.525L9.225 4.6"/></g></svg>
+    
+  </button>
+  <main class="page-shell" data-oneko-zone="attract">
     <header class="intro">
       <h1>Stephanie Wang</h1>
       <p class="intro-copy">I study computer science at Cornell, graduating in 2030.</p>
       <nav class="social-links" aria-label="Contact and social links">
-        <a href="mailto:sw2533@cornell.edu">Email <span aria-hidden="true">↗</span></a>
-        <a href="https://www.linkedin.com/in/stephjwang/">LinkedIn <span aria-hidden="true">↗</span></a>
-        <a href="https://github.com/bwuf">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="mailto:sw2533@cornell.edu" target="_blank" rel="noopener">Email <span aria-hidden="true">↗</span></a>
+        <a href="https://www.linkedin.com/in/stephjwang/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="https://github.com/bwuf" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
       </nav>
     </header>
 
@@ -27,14 +46,14 @@
         <div class="entries">
           <article class="entry">
             <div class="entry-main">
-              <h3>Project name</h3>
-              <p>A short description of what you built, the problem it solves, and your role in the work.</p>
+              <h3>Soccerbot</h3>
+              <p>Autonomous soccer-playing robot for the RoboCup Jr competition. Won Best Documentation at 2025 USA Nationals.</p>
             </div>
           </article>
           <article class="entry">
             <div class="entry-main">
-              <h3>Another project</h3>
-              <p>Add a concise blurb here. Mention the tools or ideas that made this project interesting.</p>
+              <h3><a data-oneko-zone="avoid" href="https://bwuf.itch.io/a-pawsitive-impact" target="_blank" rel="noopener" data-preview-image="https://img.itch.zone/aW1nLzM1MzY5MzY1LnBuZw==/original/XonzNK.png">A Pawsitive Impact <span aria-hidden="true">↗</span></a></h3>
+              <p>Educational stealth game about the impacts of fast fashion and clothing waste. National theme winner for the 2024 Games For Change Student Challenge.</p>
             </div>
           </article>
         </div>
@@ -47,16 +66,23 @@
         <div class="entries">
           <article class="entry">
             <div class="entry-main">
-              <h3>Role title <span class="entry-at">at</span> Organization</h3>
-              <p class="entry-date">Month YYYY – Present</p>
-              <p>Describe your focus, contribution, or impact in one or two clear sentences.</p>
+              <h3>Autopilot Software Engineer <span class="entry-at">at</span> <a href="https://cuair.org" target="_blank" rel="noopener">CUAir <span aria-hidden="true">↗</span></a></h3>
+              <p class="entry-date">Nov 2026 – Present</p>
+              <p>Working on ground control and autonomous flight rerouting for the Cornell University Unmanned Air Systems team.</p>
             </div>
           </article>
           <article class="entry">
             <div class="entry-main">
-              <h3>Previous role <span class="entry-at">at</span> Organization</h3>
-              <p class="entry-date">Month YYYY – Month YYYY</p>
-              <p>Summarize the work and outcomes you want visitors to remember.</p>
+              <h3>Broadcast Engineer <span class="entry-at">at</span> <a href="https://wvbr.com" target="_blank" rel="noopener">WVBR-FM <span aria-hidden="true">↗</span></a></h3>
+              <p class="entry-date">Sept 2026 – Present</p>
+              <p>Maintaining broadcast equipment and developing software to detect on-air silence for 93.5 WVBR-FM, Ithaca's student-run, alt-rock FM radio station.</p>
+            </div>
+          </article>
+          <article class="entry">
+            <div class="entry-main">
+              <h3>UAV Programmer <span class="entry-at">at</span> MIT Beaver Works Summer Institute</h3>
+              <p class="entry-date">July 2025 – Aug 2025</p>
+              <p>Implemented line-following and obstacle avoidance algorithms for a PX4-based quadrotor using OpenCV, Python, and ROS2.</p>
             </div>
           </article>
         </div>
@@ -65,7 +91,7 @@
 
     <footer class="page-footer">
       <span>Stephanie Wang</span>
-      <a href="mailto:sw2533@cornell.edu">Say hello <span aria-hidden="true">↗</span></a>
+      <a href="mailto:sw2533@cornell.edu" target="_blank" rel="noopener">Say hello <span aria-hidden="true">↗</span></a>
     </footer>
   </main>
 </body>
